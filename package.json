@@ -25,16 +25,16 @@
     "physics": "node tools/sim/physics.ts"
   },
   "dependencies": {
-    "three": "0.186.1"
+    "three": "0.187.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
-    "@playwright/test": "1.63.0",
-    "@size-limit/file": "14.1.0",
-    "@types/node": "24.19.0",
-    "size-limit": "14.1.0",
+    "@biomejs/biome": "2.6.8",
+    "@playwright/test": "1.65.1",
+    "@size-limit/file": "14.3.0",
+    "@types/node": "26.6.6",
+    "size-limit": "14.3.0",
     "typescript": "7.0.2",
-    "vite": "8.3.3",
-    "vitest": "5.0.3"
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
   }
 }
